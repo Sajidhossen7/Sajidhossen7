@@ -36,6 +36,7 @@ Full-Stack Software Engineer & Network Infrastructure Specialist, and a Computer
 Also working with: C, C++, Java, AI/ML model training, MikroTik/Cisco networking and NOC operations.
 
 ## Selected projects
+- **[Shobuj Uddag — Figma UI/UX design](https://www.figma.com/design/pbGqXrnXl9MbJBnBLCMF0c/Shobuj-Uddag)** — mobile app screens across 6 pages: MAIN, Admin, Customer, Delivery, Advisor and Farmer.
 
 - **[NetPulse Dashboard](https://github.com/Sajidhossen7/netpulse-dashboard)** — portable dark-mode desktop dashboard for live TCP ping monitoring and k6 stress testing.
 - **[ISP Billing Console-Based System](https://github.com/Sajidhossen7/C-Project-ISP-Billing-Console-Based-System)**
