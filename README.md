@@ -19,7 +19,7 @@ Full-Stack Software Engineer & Network Infrastructure Specialist, and a Computer
 
 <div align="center">
 
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -33,9 +33,9 @@ Full-Stack Software Engineer & Network Infrastructure Specialist, and a Computer
 
 </div>
 
-Also working with: C, C++, Java, AI/ML model training, MikroTik/Cisco networking and NOC operations.
+Web development: Next.js, React, Node.js, PHP, Laravel, HTML, CSS, JavaScript. Also working with: C, C++, Java, Python, AI/ML model training, MikroTik/Cisco networking and NOC operations.
 
-## Selected projects
+## Selected projects<br>- **[Urban Link Network Website](https://urbanlinknetwork.com)** — Bangla ISP website: packages, coverage checker, selfcare portal, BDIX/CDN, IPv6-ready, 24/7 support.<br>- **[Portfolio Website](https://sajidhossen.me)** — projects, skills and CV.<br>- **[ULN Employees](http://employees.urbanlinknetwork.com/)** — field staff app & NOC portal: geofenced attendance, live technician map, tickets, watermarked photo review, route history, performance and FCM notifications.<br>- **Uflix Mobile App** — Android live TV and movie streaming.
 - **[Shobuj Uddag — Figma UI/UX design](https://www.figma.com/design/pbGqXrnXl9MbJBnBLCMF0c/Shobuj-Uddag)** — mobile app screens across 6 pages: MAIN, Admin, Customer, Delivery, Advisor and Farmer.
 
 - **[NetPulse Dashboard](https://github.com/Sajidhossen7/netpulse-dashboard)** — portable dark-mode desktop dashboard for live TCP ping monitoring and k6 stress testing.
@@ -45,9 +45,9 @@ Also working with: C, C++, Java, AI/ML model training, MikroTik/Cisco networking
 
 ## Delivered production work
 
-- Inventory management system
-- Employee management and tracking system
-- Website and Android streaming apps
+- **[Urban Link Network Website](https://urbanlinknetwork.com)** — Bangla ISP website with packages, coverage checker, selfcare portal, BDIX/CDN, IPv6-ready positioning and 24/7 support.<br>- **[Portfolio Website](https://sajidhossen.me)** — personal portfolio with projects, skills and CV.<br>- **MS ALIF TRADERS business management system** and inventory management system
+- **[ULN Employees — Field Staff App & NOC Operations Portal](http://employees.urbanlinknetwork.com/)** — geofenced attendance/shift logs, live technician map, ticket create/assign, watermarked completion photo review, duty movement/route history, employee performance, anti-spoofing/device security alerts and FCM notifications (Laravel, PHP, Node.js, React).
+- **Uflix Mobile App** — Android streaming app for live TV and movies.
 
 ## GitHub stats
 
